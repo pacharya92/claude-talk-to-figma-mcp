@@ -2,6 +2,13 @@
 
 # Claude Talk to Figma MCP (Fork)
 
+> [!WARNING]
+> **This repo is no longer maintained.**
+>
+> There are now much better ways to drive Figma from an AI agent, starting with Figma's official MCP server. I recommend using one of those instead.
+>
+> It's been exciting building something like this. The code stays here as-is for reference, but there will be no further updates, fixes, or issue responses.
+
 > **This is a fork of [arinspunk/claude-talk-to-figma-mcp](https://github.com/arinspunk/claude-talk-to-figma-mcp)** with additional tools for high-level UI component creation and advanced Figma operations.
 
 A Model Context Protocol (MCP) plugin that allows Claude Desktop and other AI tools (GitHub Copilot, Cursor, etc.) to interact directly with Figma, enabling powerful AI-assisted design capabilities.
